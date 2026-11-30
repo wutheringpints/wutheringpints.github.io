@@ -221,3 +221,27 @@ p {
 .footer {
 
 }
+
+.jessabox button[src*=""] {
+  background: #ffffff;
+  border-radius: 50%;
+  padding: 2px;
+}
+
+.imgbox button {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+
+.readingbox .imgbox button {
+  width: 85%;
+  max-width: 100%;
+  height: auto;
+   background-color: rgb(255, 255, 255);
+   border: none;
+    cursor: pointer;
+
+  
+  
+}

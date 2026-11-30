@@ -1,0 +1,155 @@
+<head>
+   <link rel="stylesheet" href="/realization/stylesjessa.css" id=shtylesheet>
+    <title>The Unclashable Blade</title>
+    <link rel="icon" type="image/x-icon" href="/images/jessa/favicon.ico">
+
+</head>
+
+<style>
+  .topnav a.active { background-color: rgb(255, 175, 0);}
+</style>
+
+<body>
+
+<div class="topnav" id="actualPage1" style="display: none;">
+  <a href="/">???</a>
+  <a class="active" href="/realization">???</a>
+  <a href="">???</a>
+
+</div>
+<br>
+
+<div class="readingbox" id="scaryButton">
+
+
+  <div class="imgbox" >
+
+  <button id="id"><img src="button.png" onclick="playMusic()" ></button>
+
+      <script>function playMusic(){
+        var music = new Audio('evil.mp3');
+      music.volume = 0.1;  music.play();
+      const element = document.getElementById("scaryButton");
+    document.getElementById("actualPage1").style.display = "block";
+    document.getElementById("actualPage2").style.display = "block";
+    document.getElementById("actualPage3").style.display = "block";
+    document.getElementById('shtylesheet').setAttribute('href', "/realization/stylesjessa.css");
+
+      element.remove(); 
+
+
+
+      music.addEventListener('ended', function() {
+          this.currentTime = 0;
+          this.play();
+      }, false);
+
+
+        }
+    </script>
+  </div>
+
+  <div class="textBox"">
+<h4>Click above.</h4>
+</div>
+
+
+</div>
+
+<div class="readingbox" id="actualPage2" style="display: none;">
+
+
+
+<div class="reviewbox">
+<p>Yolisa was beaten down by Harley, and Yang was in no place to stand up and fight again. It was strange in a way, they weren’t all too far off beating her, perhaps the Docent had just gotten much luckier on this day.</p>
+<p>She could taste blood in her mouth. It wasn’t too far off from when she had got her eye gouged out, or was attacked by Yaksha. It always seemed to end the same way for Yolisa, she’d try to do something by herself and then be kicked down by the world again.</p>
+<p>Perhaps her mother was right, though she had softened up eventually, her original statement about her being useless seemed to prove itself true every time.</p>
+<p>…</p>
+<p>Yolisa missed her mother. She missed the entire estate. The workers, her family, not being constantly attacked by people she clearly couldn’t fight against.</p>
+<p>…</p>
+<p>It’d probably be a few minutes before Harley decided to finish either of them off, she could hear her gloating about Yang's arrogance again, but she wasn’t really paying attention. In her head, there was no "retry" for this fight. They had lost, and their journey was coming to an end.</p>
+<p>…</p>
+<p>She was certain no one was coming to help her now. She would die another, normal death, not some noble "going out in a blaze of glory" like she thought she’d get when she met the people of the backstreets for the first time, or some sort of gory mess that would at least get people to remember her..</p>
+<p>No one was going to help her. She would die in some slum where she couldn’t even be sure anyone would question where she’s been all this time or what happened to her. No one would help her, and no one would look for her.</p>
+<p>…She couldn’t be sure of how Yang was feeling, she couldn’t even see him.</p>
+<p>She couldn’t see anything.</p>
+<p>She couldn’t even move.</p>
+<p>…Then she got pretty disappointed in herself. She couldn’t help him either. What sort of training had she been doing all this time if she couldn’t even help her friend?</p>
+<p>All the other people she knew had gone so far with their power. She couldn’t say she knew where they were anymore, but she knew they were probably doing much better than she was, holding out on their own much better than she was.</p>
+<p>...Maybe they knew she was dying right now. They knew where she was, and were going out of their way to leave her out here, bleeding out in an alleyway because she was weak, and because she was "weak", she didn’t deserve to live.</p>
+<p>…Plenty of the people she knew all got big moments or flashy fights for being upset. She was sort of jealous of them now, wishing she had went back and threw a fit in front of all her friends so they could tell her how important she is and she could level herself with the praise.</p>
+<p>…Maybe she missed them.</p>
+<p>Maybe she wanted to talk to someone.</p>
+<p>Anyone at all. She wanted someone who could help her, She wanted someone to give her direction and tell her what she could do in this situation.</p>
+<p>…</p>
+<p>…Well, there is someone here now.</p>
+</div>
+
+</div>
+
+<div class="textBox" id="actualPage3" style="display: none;">
+<h4>???, ??/??/??</h4>
+</div>
+
+<script>
+  const characters = {
+    'Yolisa': {
+      icon: '/images/jessa/yolisaicon.png',
+      color: 'rgb(176, 148, 232)'
+    },
+    'Yang Dingliu': {
+      icon: '/images/jessa/yangicon.png',
+      color: 'rgb(140, 168, 255)'
+    },
+    // The compass
+    '???': {
+      icon: '/images/jessa/luopanicon.png',
+      color: 'rgb(226, 138, 186)'
+    },
+
+    'Harley': {
+      icon: '/images/jessa/harleyicon.png',
+      color: 'rgb(255, 175, 0)'
+    },
+
+    'unknownA': {
+      icon: null,
+      color: 'rgb(255, 176, 120)'
+    },
+    'unknownB': {
+      icon: null,
+      color: 'rgb(140, 224, 170)'
+    },
+    'Passerby': {
+      icon: null,
+      color: 'rgb(190, 190, 190)'
+    }
+  };
+
+  document.querySelectorAll('.jessabox p').forEach(p => {
+    const name = p.dataset.char || Object.keys(characters).find(n => p.textContent.startsWith(n));
+    const char = characters[name];
+
+    if (!char) return;
+
+    p.style.color = char.color;
+
+    const wrapper = document.createElement('div');
+    wrapper.style.cssText = 'display:flex; align-items:flex-start; gap:10px;';
+
+    let icon;
+    if (char.icon) {
+      icon = document.createElement('img');
+      icon.src = char.icon;
+      icon.style.cssText = 'width:36px; height:36px; object-fit:contain; flex-shrink:0; margin-top:0px;';
+    } else {
+      icon = document.createElement('div');
+      icon.style.cssText = 'width:36px; height:36px; flex-shrink:0;';
+    }
+
+    p.parentNode.insertBefore(wrapper, p);
+    wrapper.appendChild(icon);
+    wrapper.appendChild(p);
+  });
+</script>
+</body>

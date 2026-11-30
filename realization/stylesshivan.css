@@ -1,0 +1,251 @@
+:root {
+  --bg: #ffffff;
+  --text: #000000;
+  --link: #ff0000;
+  --panel-bg: #ffffff;
+}
+
+body {
+  background-color: var(--bg);
+
+}
+
+h1 {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  text-align: center;
+}
+
+h2 {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  text-align: left;
+}
+
+p {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.topnav {
+  background-color: var(--bg);
+  overflow: hidden;
+}
+
+.topnav a {
+  float: left;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-family: "Courier New", monospace;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color: #ffffff;
+  color: #ff0000;
+}
+
+.topnav a.active {
+  background-color: #ff0000;
+  color: rgb(255, 255, 255);
+}
+
+.textbox {
+  overflow: hidden;
+  padding: 10px 50px 50px 50px;
+  text-align: center;
+}
+
+.readingbox {
+  box-sizing: border-box;
+  max-width: 950px;
+  margin: 20px auto 40px;
+  padding: 20px 0;
+  background: var(--panel-bg);
+}
+
+.reviewbox,
+.jessabox {
+  box-sizing: border-box;
+  overflow: hidden;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.reviewbox {
+  padding-top: 10px;
+  padding-bottom: 15px;
+}
+
+.jessabox {
+  padding-top: 10px;
+  padding-bottom: 5px;
+}
+
+.reviewbox p {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+  line-height: 1.7;
+  margin: 0 0 1em;
+}
+
+.jessabox p {
+  color: rgb(160, 150, 245);
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+  line-height: 1.7;
+  margin: 0 0 1em;
+}
+
+.jessabox img[src*=""] {
+  background: #ffffff;
+  border-radius: 50%;
+  padding: 2px;
+}
+
+.jessabox button[src*=""] {
+  background: #ffffff;
+  border-radius: 50%;
+  padding: 2px;
+}
+
+
+.sharkbox p {
+  color: rgb(255, 0, 0);
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.reviewbox a {
+  color: var(--link);
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+}
+
+.reviewbox h4 {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+}
+
+.textbox h2 {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+}
+
+.reviewbox h3 {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+}
+
+.textbox h3 {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  font-size: 15px;
+}
+
+.textbox h4 {
+  color: var(--text);
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+}
+
+.imgbox {
+  justify-content: center;
+  align-items: center;
+}
+ 
+.imgbox img {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+
+.imgbox button {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+ 
+.readingbox .imgbox {
+  padding: 10px 50px 15px 50px;
+  box-sizing: border-box;
+}
+ 
+.readingbox .imgbox img {
+  width: 85%;
+  max-width: 100%;
+  height: auto;
+}
+ 
+.readingbox .imgbox button {
+  width: 85%;
+  max-width: 100%;
+  height: auto;
+   background-color: rgb(255, 255, 255);
+   border: none;
+    cursor: pointer;
+
+  
+  
+  }
+  
+   
+ 
+
+.imgbox h3 {
+  color: var(--text);
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+}
+ 
+.imgbox p {
+  color: var(--text);
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+}
+ 
+.imgbox h2 {
+  color: var(--text);
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 25px;
+}
+
+.alert {
+  padding: 20px;
+  background-color: #2600ff;
+  color: rgb(255, 255, 255);
+  margin-bottom: 15px;
+  font-family: "Courier New", monospace;
+}
+
+.closebtn {
+  margin-left: 15px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  float: right;
+
+  font-size: 40px;
+  line-height: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.closebtn:hover {
+  color: rgb(255, 255, 255);
+}
+
+.footer {
+
+}
