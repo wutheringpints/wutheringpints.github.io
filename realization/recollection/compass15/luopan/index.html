@@ -585,8 +585,7 @@
         Toggle configurator
       </button>
     </div>
-    <!-- The wallpaper config is displayed in an iframe to make it possible to use keyboard for entering values (it's consumed by
-        the runner in the original document). -->
+
     <iframe class="floating-control" id="wallpaper-config-iframe" src="about:blank"></iframe>
 
     <div id="message-container">
@@ -595,7 +594,7 @@
     </div>
 
    <script>
-     // Ads disabled for self-hosting: skip straight to the "done" callbacks so the game never waits.
+
      const adBreak = adConfig = function (o) {
        if (o && typeof o.adBreakDone === "function") o.adBreakDone({});
      };
@@ -718,19 +717,15 @@
           return function (text) {
             if (arguments.length > 1)
               text = Array.prototype.slice.call(arguments).join(" ");
-            // These replacements are necessary if you render to raw HTML
-            //text = text.replace(/&/g, "&amp;");
-            //text = text.replace(/</g, "&lt;");
-            //text = text.replace(/>/g, "&gt;");
-            //text = text.replace('\n', '<br>', 'g');
+
             console.log(text);
             if (text === "Entering main loop.") {
-              // It seems that this text ensures game is loaded.
+
               ensureAspectRatio();
             }
             if (element) {
               element.value += text + "\n";
-              element.scrollTop = element.scrollHeight; // focus on bottom
+              element.scrollTop = element.scrollHeight; 
             }
           };
         })(),
@@ -750,7 +745,7 @@
           if (text === Module.setStatus.last.text) return;
           var m = text.match(/([^(]+)\((\d+(\.\d+)?)\/(\d+)\)/);
           var now = Date.now();
-          if (m && now - Module.setStatus.last.time < 30) return; // if this is a progress update, skip it if too soon
+          if (m && now - Module.setStatus.last.time < 30) return;
           Module.setStatus.last.time = now;
           Module.setStatus.last.text = text;
           if (m) {
@@ -764,8 +759,7 @@
             progressElement.max = null;
             progressElement.hidden = true;
 
-            // If there are no status text, we are finished and can display
-            // the canvas and hide the spinner
+
             if (!text) {
               spinnerElement.style.display = "none";
               canvasElement.style.display = "block";
@@ -789,7 +783,7 @@
       };
       Module.setStatus("Downloading...");
       window.onerror = function (event) {
-        // TODO: do not warn on ok events like simulating an infinite loop or exitStatus
+
         Module.setStatus("Exception thrown, see JavaScript console");
         spinnerElement.style.display = "none";
         Module.setStatus = function (text) {
@@ -797,16 +791,14 @@
         };
       };
 
-      // Route URL GET parameters to argc+argv
+
       if (typeof window === "object") {
         Module['arguments'] = window.location.search.substr(1).trim().split('&');
-        // If no args were passed arguments = [''], in which case kill the single empty string.
+
         if (!Module['arguments'][0]) {
           Module['arguments'] = [];
         }
       }
-
-      // add in the script code
       
 
       function toggleElement(id) {
@@ -835,21 +827,21 @@
       {
         if (typeof exceptionHandler == "function") {
             g_pJSExceptionHandler = exceptionHandler;
-        } // end if
-      } // end setJSExceptionHandler
+        } 
+      }
 
       function hasJSExceptionHandler()
       {
         return (g_pJSExceptionHandler != undefined) && (typeof g_pJSExceptionHandler == "function");
-      } // end hasJSExceptionHandler
+      } 
 
       function doJSExceptionHandler( exceptionJSON )
       {
         if (typeof g_pJSExceptionHandler == "function") {
           var exception = JSON.parse( exceptionJSON );
           g_pJSExceptionHandler( exception );
-        } // end if
-      } // end doJSExceptionHandler
+        } 
+      } 
 
       function manifestFiles()
       {
@@ -873,7 +865,7 @@
 
       function onFirstFrameRendered()
       {
-          //console.log("First frame rendered!");
+         
       }
 
       function onGameSetWindowSize(width,height)
@@ -896,38 +888,37 @@
        var pCallbackAdBreakDone = pRValueCopy + (4*16);
 
        adBreak({
-         "type": "reward",                    // The type of this placement
-         "name": adId,                        // A descriptive name for this placement
+         "type": "reward",                    
+         "name": adId,                     
 
-         "beforeAd": () => {                  // Prepare for the ad. Mute and pause the game flow
+         "beforeAd": () => {                 
            console.log("beforeAd");
-           // trigger _callback_beforeAd to game
+   
            doGMLCallback( pCallbackBeforeAd, { id:adId } );
          },
-         "afterAd" : () => {                   // Resume the game and re-enable sound
+         "afterAd" : () => {               
            console.log("afterAd");
-           // trigger _callback_afterAd to game
+  
            doGMLCallback( pCallbackAfterAd, { id:adId } );
          },
-         "beforeReward": (showAdFn) => {      // Show reward prompt (call showAdFn() if clicked)
+         "beforeReward": (showAdFn) => {      
            console.log("beforeReward");
            showAdFn();
-           // Setup native prompt to indicate ad will load
-           // Will not be setup by dev so this UX controlled by GXC
+
          },
-         "adDismissed": () => {               // Player dismissed the ad before it finished
+         "adDismissed": () => {              
            console.log("adDismissed");
-           // trigger _callback_adDismissed to game
+ 
            doGMLCallback( pCallbackAdDismissed, { id:adId } );
          },
-         "adViewed": () => {                  // Player watched the ad–give them the reward.
+         "adViewed": () => {                  
            console.log("adViewed");
-           // trigger _callback_adViewed to game
+  
            doGMLCallback( pCallbackAdViewed, { id:adId } );
          },
-         "adBreakDone": (placementInfo) => {  // Always called (if provided) even if an ad didn't show
+         "adBreakDone": (placementInfo) => {  
            console.log("adBreakDone");
-           // trigger _callback_adBreakDone to game
+  
            doGMLCallback( pCallbackAdBreakDone, { id:adId } );
            triggerAdPostfix( pRValueCopy );
          }, 
@@ -962,16 +953,16 @@
         const maxHeight = window.innerHeight;
         var newHeight, newWidth;
 
-        // Find the limiting dimension.
+
         var heightQuotient = startingHeight / maxHeight;
         var widthQuotient = startingWidth / maxWidth;
 
         if (heightQuotient > widthQuotient) {
-          // Max out on height.
+
           newHeight = maxHeight;
           newWidth = newHeight * startingAspect;
         } else {
-          // Max out on width.
+
           newWidth = maxWidth;
           newHeight = newWidth / startingAspect;
         }
@@ -980,8 +971,8 @@
         canvasElement.style.width = newWidth + "px";
       }
 
-      function pause() { // Don't change the name - GX Mobile calls it when the app becomes inactive.
-        if (!canvasElement.classList.contains("active")) { // Wait for the canvas to load.
+      function pause() { 
+        if (!canvasElement.classList.contains("active")) { 
           return
         }
         
@@ -1559,6 +1550,11 @@
 
         wallpaper_update_config(JSON.stringify(wallpaperConfig));
       }
+    </script>
+    <script>
+      document.getElementById("canvas").addEventListener("touchmove", function (e) {
+        e.preventDefault();
+      }, { passive: false });
     </script>
     <script async type="text/javascript" src="runner.js"></script>
 
