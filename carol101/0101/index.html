@@ -27,7 +27,7 @@
 
 <div class="readingbox">
 
-<div class="reviewbox">
+<div class="reviewbox" id="revealBox2">
 <p>It was quiet in the Facer house today.</p>
 <p>Caroline was still in bed, it was late after all. She’s had trouble sleeping for as long as she can remember now. There was something in her mind she couldn’t seem to shake which was making it almost impossible for her to see herself to sleep.</p>
 <p>Usually she would use special tablets or pills, whatever she could find to see herself to sleep. But tonight she had decided not to. She didn’t know herself why she had decided it wasn’t worth it, but here she was anyway. Sat in her bed on Christmas Eve, waiting for the night to pass her by.</p>
@@ -62,12 +62,13 @@
 <script>
   function revealImage() {
     var music = new Audio('christmas.mp3');
-    music.volume = 0.1;  music.play();
+    music.volume = 0.5;  music.play();
     document.getElementById("revealBox").remove();
+    document.getElementById("revealBox2").remove();
     document.getElementById("revealImage").style.display = "block";
 
       music.addEventListener('ended', function() {
-          window.location.replace('https://www.example.com/');
+          window.location.replace('https://wutheringpints.github.io/carol101/0102/');
       }, false);
 
 
