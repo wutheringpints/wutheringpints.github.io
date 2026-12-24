@@ -1,0 +1,78 @@
+<head>
+   <link rel="stylesheet" href="/realization/stylesjessa.css">
+    <title>Caroline gets a job</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/bonus/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/bonus/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/bonus/favicon-16x16.png">
+  <link rel="manifest" href="/images/bonus/site.webmanifest">
+</head>
+
+    <style>
+      .revealbtn { display: block; margin: 0 auto; padding: 0; background: none; border: none; cursor: pointer; }
+      .revealbtn img { display: block; max-width: 100%; height: auto; }
+      .revealbtn:focus-visible { outline: 2px solid rgb(255, 175, 0); outline-offset: 4px; }
+    </style>
+
+</head>
+
+<body>
+
+<div class="topnav">
+  <a href="/">???</a>
+  <a class="active" href="/realization">???</a>
+  <a href="">???</a>
+
+</div>
+<br>
+
+<div class="readingbox">
+
+<div class="reviewbox">
+<p>It was quiet in the Facer house today.</p>
+<p>Caroline was still in bed, it was late after all. She’s had trouble sleeping for as long as she can remember now. There was something in her mind she couldn’t seem to shake which was making it almost impossible for her to see herself to sleep.</p>
+<p>Usually she would use special tablets or pills, whatever she could find to see herself to sleep. But tonight she had decided not to. She didn’t know herself why she had decided it wasn’t worth it, but here she was anyway. Sat in her bed on Christmas Eve, waiting for the night to pass her by.</p>
+<p>1:17 AM. She wasn’t even sure time was moving at this point. It felt like it had been much longer that she had been in bed.</p>
+<p>…Caroline questioned herself. Why hadn’t she taken her pills? There was no benefit to sitting like this for hours. Perhaps it would be better if she went downstairs and took them quickly, at least she wouldn’t be tired tomorrow. Not that her family really does all that much on Christmas. They don’t go out into X corp or see friends on the day, usually they’d keep to themselves and enjoy the festivities alone. That was how it was when she was younger, at least. Before she joined that horrible corporation.</p>
+<p>That's how life is though, she decided. She was destined to join that wretched place, and that’s why she is the way she is today. If she hadn't done that, would she even be Caroline Facer? Would the definition of the person she is be different? Caroline knows exactly who she is, and what she wants. She decided years ago that she wouldn’t bend to the wishes of whoever she thought was trying to use her unless she saw some sort of benefit for herself.</p>
+<p>The people who want her to act without benefit to herself must hate Caroline, the idea that they could twist their words in such a way that Caroline would follow them without thinking for herself sounded like a horrible lie to her. Caroline despises liars, after all.</p>
+<p>There was nothing more to say on that matter, thankfully. She used to be surrounded by people that wanted to use her for their own gain, or their own problems. Now Caroline is free, and Caroline is happy.</p>
+<p>Speaking of Caroline, she finally got up from her bed, sitting and rubbing her eyes for a moment before getting up onto her feet. She squinted, peering into the darkness of her room as she grew re-accustomed to the dark, before shuffling out of her room and towards the stairs.</p>
+<p>There was a certain numbness about her tonight, Caroline felt as if she couldn’t really smell all that great, and her body felt numb and almost untouchable. This issue must’ve arisen from her not taking her medication, she assumed. She felt sillier and sillier for taking it so late, usually she was quite good at being organised. It was part of being normal, after all. Normal people are able to go about their lives doing things when they need to be done and being active when they need to be active. That's how it is, and that’s how it will be.</p>
+<p>She was in the kitchen now, searching the cabinets for her medicine, it didn’t help that she didn’t turn the light on, but some sort of strange tunnel vision seemed to have come over her. She couldn’t think straight tonight. Everything felt off. Weird, almost. The feeling was growing in her chest, an oddness emanating from her that hadn’t built up in her since she was in her last job.</p>
+<p>…Suddenly, she noticed an odd, unplaceable sound coming from the living room. Maybe her Niece was looking over her gifts early? She hadn’t known her for long, seen as though Caroline had been away for almost her entire life, but it seemed like something Sophia would do. Caroline stepped away from the cabinet and towards the door of the living room, getting ready to scold Sophia for being up so late. She didn’t really like telling her off, but her sister would probably end up scolding Sophia for it anyway, so the job fell on her.</p>
+<p>Caroline quietly opened the door.</p>
+</div>
+
+<div class="reviewbox" id="revealBox">
+  <button id="revealButton" class="revealbtn" onclick="revealImage()">
+    <img src="button.png" alt="Open the door">
+  </button>
+</div>
+
+<div class="imgbox" id="revealImage" style="display: none;">
+  <img src="/images/jessa/dreamSophie.png" alt="Carolines niece with a weapon going through her head.">
+</div>
+
+</div>
+
+<div class="textBox">
+<h4>???, ??/??/??</h4>
+</div>
+
+<script>
+  function revealImage() {
+    var music = new Audio('christmas.mp3');
+    music.volume = 0.1;  music.play();
+    document.getElementById("revealBox").remove();
+    document.getElementById("revealImage").style.display = "block";
+
+      music.addEventListener('ended', function() {
+          window.location.replace('https://www.example.com/');
+      }, false);
+
+
+
+  }
+</script>
+
+</body>
