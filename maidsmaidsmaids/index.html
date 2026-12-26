@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <link rel="stylesheet" href="/realization/stylesjessa.css">
+  <title>Maids Maids Maids</title>
+    <link rel="icon" type="image/x-icon" href="/images/jessa/faviconold.ico">
+</head>
+
+<body>
+
+  <div class="topnav">
+    <a href="/">maids</a>
+    <a class="active" href="/realization">maids</a>
+    <a href="">maids</a>
+  </div>
+  <br>
+
+  <div class="readingbox">
+
+<p id="p"></p>
+
+  <div class="imgbox" id="imgBox"></div>
+
+  <p>check back later for more maidsmaidsmaids!</p>
+
+  </div>
+  <script>
+    const imgBox = document.querySelector("#imgBox");
+    const img = new Image();
+    let random = Math.floor(Math.random() * 3);
+
+    switch (random) {
+      case 0:
+        img.src = "/images/jessa/yellow.png";
+        img.alt = "Yellow image";
+        console.log("0");
+
+        var paragraph = document.getElementById("p");
+        var text = document.createTextNode("Yellow!");
+
+        paragraph.appendChild(text);
+
+        break;
+
+      case 1:
+        img.src = "/images/jessa/jessa.png"; 
+        img.alt = "Jessa image";
+        console.log("1");
+        var paragraph = document.getElementById("p");
+        var text = document.createTextNode("Jessa!");
+        paragraph.appendChild(text);
+        break;
+
+      case 2:
+        img.src = "/images/jessa/friday.png"; 
+        img.alt = "Friday image";
+        console.log("2");
+        var paragraph = document.getElementById("p");
+        var text = document.createTextNode("Friday");
+        paragraph.appendChild(text);
+        break;
+      default:
+    }
+
+    imgBox.appendChild(img);
+  </script>
+
+</body>
+</html>
