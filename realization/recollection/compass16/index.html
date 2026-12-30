@@ -1,0 +1,180 @@
+<head>
+   <link rel="stylesheet" href="/realization/stylesjessa.css">
+    <title>The Unclashable Blade</title>
+    <link rel="icon" type="image/x-icon" href="/images/jessa/favicon.ico">
+
+</head>
+
+
+<body>
+
+<div class="topnav">
+  <a href="/">???</a>
+  <a class="active" href="/realization">???</a>
+  <a href="">???</a>
+
+</div>
+<br>
+
+<div class="readingbox">
+
+<div class="jessabox">
+<p>Luopan: “...Yang?”</p>
+</div>
+
+<div class="reviewbox">
+<p>Yang and Yolisa stepped out from the dark, Yang readjusting his coat as he looked on at his aunt.</p>
+<p>Yang looked more composed than usual now, knowing his plan was back on track he was able to relax, though Yolisa could tell there was still something nagging at him after losing to the Docent.</p>
+</div>
+
+<div class="jessabox">
+<p>Yang Dingliu: “..Hello Luopan, Yes. It’s me. It’s been quite a while since we’ve seen each other, I don’t know if Yolisa’s told you about our plan yet but I can always give you the details once we’re-”</p>
+</div>
+
+<div class="reviewbox">
+<p>Luopan was already up, giving him a very forceful pat on the shoulder as she shot him a wide grin.</p>
+</div>
+
+<div class="jessabox">
+<p>Luopan: “It’s been so long, little man! Gosh, I haven't seen you in what.. Three.. Four years? How have you been?-”</p>
+</div>
+
+<div class="reviewbox">
+<p>Caught off guard by Luopan's cheery tone, Yang hesitated slightly before speaking up.</p>
+</div>
+
+<div class="jessabox">
+<p>Yang Dingliu: “...Lu, this isn’t time for small talk. Me and Yolisa have a very serious mission to continue and sitting here with all this useless small talk is just delaying our work.”</p>
+
+<p>Luopan: “Whew, Jeez..”</p>
+</div>
+
+<div class="reviewbox">
+<p>Luopan leaned back, groaning and seemingly unimpressed by her nephew’s attitude. She took another puff of her pipe before berating Yang slightly, her words seeming sharper all of a sudden.</p>
+</div>
+
+<div class="jessabox">
+<p>Luopan: “Did you wake up on the wrong side of the bed or something? What's your problem, hm? I didn’t save your ass so you could start bitching at me as soon as you wake up you little shit.”</p>
+
+<p>Yang Dingliu: “..I’m bitching? Lu, I have very important things to be doing right now and I don’t need your feelings getting in the way of-”</p>
+</div>
+
+<div class="reviewbox">
+<p>Luopan glared at Yang. She seemed to stand up stiffer, scowling at him as she took another puff from her pipe.</p>
+</div>
+
+<div class="jessabox">
+<p>Yang Dingliu: “...”</p>
+
+<p>Luopan: “...Go on.”</p>
+
+<p>Yang Dingliu: “...I-I’m sorry ma’am.”</p>
+
+<p>Luopan: “...And?”</p>
+
+<p>Yang Dingliu: “...And what?”</p>
+</div>
+
+<div class="reviewbox">
+<p>He sighed, rubbing his face and calming himself.</p>
+</div>
+
+<div class="jessabox">
+<p>Luopan: “..How long have we not seen each other for? I kinda forgot bud.”</p>
+
+<p>Yang Dingliu: “It’s been at least 3 years, we lost touch after you moved away from U corp, remember? I was too busy being snagged under the claws of that horrible woman.”</p>
+
+<p>Luopan: “..Right. Anyway..”</p>
+
+<p>Luopan: “No, your buddy didn’t tell me what your "plan" or "mission" or whatever was, me and her just got to know each other. She seems pretty interesting!”</p>
+</div>
+
+<div class="reviewbox">
+<p>Luopan leaned in next to Yang, putting her hand to her mouth as she whispered smugly into his ear.</p>
+</div>
+
+<div class="jessabox">
+<p>Luopan: “Her accent is a bit strong though, I’d be totally lying if I said she wasn’t a little hard to understand.”</p>
+
+<p>Yang Dingliu: “Personal space, Lu.”</p>
+
+<p>Luopan: “Sorry! Sorry..”</p>
+</div>
+
+<div class="reviewbox">
+<p>Putting her hands up, Luopan took a few steps back, laughing a little to try and ease the tension.</p>
+</div>
+
+<div class="jessabox">
+<p>Luopan: “Ahem. What's this big plan then, hm?”</p>
+</div>
+
+<div class="reviewbox">
+<p>She seemed to turn her head to Yolisa, who had been watching them awkwardly the entire time.</p>
+</div>
+
+<div class="jessabox">
+<p>Yolisa: “Well! Well.. ..S’pposedly we’re supposed to find this compass, and they-it-whatever it is will tell us how to find-”</p>
+
+<p>Luopan: “Cut it, cut it.”</p>
+
+<p>Yolisa: “Hm? What's to do?”</p>
+
+<p>Luopan: “You said the compass.”</p>
+
+<p>Yang Dingliu: “..Is there something wrong with my plan? I thought you’d-”</p>
+
+<p>Luopan: “Yang, buddy.. Kid..”</p>
+
+<p>Luopan: “You’re out of luck if you want that from me.”</p>
+</div>
+
+</div>
+
+<div class="textBox">
+<h4>???, ??/??/??</h4>
+</div>
+
+<script>
+  const characters = {
+    'Yolisa': {
+      icon: '/images/jessa/yolisaicon.png',
+      color: 'rgb(176, 148, 232)'
+    },
+    'Yang Dingliu': {
+      icon: '/images/jessa/yangicon.png',
+      color: 'rgb(140, 168, 255)'
+    },
+    'Luopan': {
+      icon: '/images/jessa/luopanicon.png',
+      color: 'rgb(226, 138, 186)'
+    }
+  };
+
+  document.querySelectorAll('.jessabox p').forEach(p => {
+    const name = p.dataset.char || Object.keys(characters).find(n => p.textContent.startsWith(n));
+    const char = characters[name];
+
+    if (!char) return;
+
+    p.style.color = char.color;
+
+    const wrapper = document.createElement('div');
+    wrapper.style.cssText = 'display:flex; align-items:flex-start; gap:10px;';
+
+    let icon;
+    if (char.icon) {
+      icon = document.createElement('img');
+      icon.src = char.icon;
+      icon.style.cssText = 'width:36px; height:36px; object-fit:contain; flex-shrink:0; margin-top:0px;';
+    } else {
+      icon = document.createElement('div');
+      icon.style.cssText = 'width:36px; height:36px; flex-shrink:0;';
+    }
+
+    p.parentNode.insertBefore(wrapper, p);
+    wrapper.appendChild(icon);
+    wrapper.appendChild(p);
+  });
+</script>
+</body>
