@@ -27,7 +27,7 @@
   <script>
     const imgBox = document.querySelector("#imgBox");
     const img = new Image();
-    let random = Math.floor(Math.random() * 4);
+    let random = Math.floor(Math.random() * 6);
     console.log(random);
 
     switch (random) {
@@ -67,6 +67,23 @@
         var text = document.createTextNode("Erlica!");
         paragraph.appendChild(text);
         break;
+      case 4:
+        img.src = "/images/jessa/jessaalt.png"; 
+        img.alt = "facer 101";
+
+        var paragraph = document.getElementById("p");
+        var text = document.createTextNode("dont be so sure");
+        paragraph.appendChild(text);
+        break;
+      case 5:
+        img.src = "/images/jessa/capgras.png"; 
+        img.alt = "Capgras image";
+
+        var paragraph = document.getElementById("p");
+        var text = document.createTextNode("Capgras!");
+        paragraph.appendChild(text);
+        break;
+
       default:
     }
 
